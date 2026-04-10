@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Portal - 72.60.29.201</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #e5e5e5;
+            min-height: 100vh;
+        }
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 1px solid #2a2a3e;
+        }
+        .header h1 { font-size: 1.5rem; font-weight: 600; color: #fff; }
+        .header p { font-size: 0.85rem; color: #888; margin-top: 0.25rem; }
+        .container { max-width: 900px; margin: 0 auto; padding: 1.5rem; }
+        .section {
+            margin-bottom: 1.5rem;
+        }
+        .section-title {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #666;
+            margin-bottom: 0.75rem;
+            padding-left: 0.25rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 0.75rem;
+        }
+        .card {
+            background: #141414;
+            border: 1px solid #222;
+            border-radius: 10px;
+            padding: 1.25rem;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.15s ease;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .card:hover {
+            border-color: #333;
+            background: #1a1a1a;
+            transform: translateY(-1px);
+        }
+        .icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .icon.green { background: #0d3320; color: #4ade80; }
+        .icon.blue { background: #1e293b; color: #60a5fa; }
+        .icon.purple { background: #2e1065; color: #a78bfa; }
+        .icon.orange { background: #431407; color: #fb923c; }
+        .icon.red { background: #450a0a; color: #f87171; }
+        .icon.teal { background: #042f2e; color: #2dd4bf; }
+        .icon.pink { background: #500724; color: #f472b6; }
+        .info h3 { font-size: 0.9rem; font-weight: 500; color: #eee; }
+        .info p { font-size: 0.75rem; color: #666; margin-top: 0.15rem; word-break: break-all; }
+        .status {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #4ade80;
+            margin-right: 4px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.4; }
+        }
+        .creds {
+            font-size: 0.65rem;
+            color: #555;
+            margin-top: 0.35rem;
+            padding: 0.35rem 0.5rem;
+            background: #0d0d0d;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1><span class="status"></span> Server Portal</h1>
+        <p>72.60.29.201 &middot; Dokploy</p>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <div class="section-title">Management</div>
+            <div class="grid">
+                <a href="http://72.60.29.201:3000" class="card" target="_blank">
+                    <div class="icon blue">&#9881;</div>
+                    <div class="info">
+                        <h3>Dokploy Dashboard</h3>
+                        <p>http://72.60.29.201:3000</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Communication &amp; Business</div>
+            <div class="grid">
+                <a href="http://whatsapp.72.60.29.201.nip.io" class="card" target="_blank">
+                    <div class="icon green">&#128172;</div>
+                    <div class="info">
+                        <h3>WhatsApp API</h3>
+                        <p>go-whatsapp-web-multidevice</p>
+                        <div class="creds">admin / ih9tdgsswef0fgmze8nupuhpdfhc0u7r</div>
+                    </div>
+                </a>
+                <a href="http://freepbx-twillo-fzprjv.72.60.29.201.nip.io" class="card" target="_blank">
+                    <div class="icon teal">&#9742;</div>
+                    <div class="info">
+                        <h3>Twilio Voice</h3>
+                        <p>Twilio Voice Quickstart Server</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Frooty.ai</div>
+            <div class="grid">
+                <a href="https://frooty.ai" class="card" target="_blank">
+                    <div class="icon purple">&#127815;</div>
+                    <div class="info">
+                        <h3>Frooty Frontend</h3>
+                        <p>frooty.ai</p>
+                    </div>
+                </a>
+                <a href="https://api.frooty.ai" class="card" target="_blank">
+                    <div class="icon purple">&#128268;</div>
+                    <div class="info">
+                        <h3>Frooty API</h3>
+                        <p>api.frooty.ai</p>
+                    </div>
+                </a>
+                <a href="https://adobe.frooty.ai" class="card" target="_blank">
+                    <div class="icon red">&#127912;</div>
+                    <div class="info">
+                        <h3>Frooty Adobe Web</h3>
+                        <p>adobe.frooty.ai</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Hyperlancer</div>
+            <div class="grid">
+                <a href="https://hyperlancer.org" class="card" target="_blank">
+                    <div class="icon orange">&#9889;</div>
+                    <div class="info">
+                        <h3>Hyperlancer</h3>
+                        <p>hyperlancer.org</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">WordPress</div>
+            <div class="grid">
+                <a href="https://kashmiranagurgaon.com" class="card" target="_blank">
+                    <div class="icon blue">&#128240;</div>
+                    <div class="info">
+                        <h3>Kashmirana Gurgaon</h3>
+                        <p>kashmiranagurgaon.com</p>
+                    </div>
+                </a>
+                <a href="http://wordpress2.72.60.29.201.nip.io" class="card" target="_blank">
+                    <div class="icon blue">&#128240;</div>
+                    <div class="info">
+                        <h3>WordPress #2</h3>
+                        <p>wordpress2.72.60.29.201.nip.io</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
